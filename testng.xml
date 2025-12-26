@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Demoblaze Automation Suite" verbose="1">
+
+    <!-- 🔥 WAJIB: Extent Report Listener -->
+    <listeners>
+        <listener class-name="com.praktikum.uas.nisa.utils.ExtentTestListener"/>
+    </listeners>
+
+    <!-- 🔹 LOGIN TESTS -->
+    <test name="Login Tests">
+        <classes>
+            <class name="com.praktikum.uas.nisa.tests.LoginTest">
+                <methods>
+                    <include name="testValidLogin"/>
+                    <include name="testInvalidPassword"/>
+                    <include name="testInvalidUsername"/>
+                    <include name="testLogout"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- 🔹 PRODUCT TESTS -->
+    <test name="Product Tests">
+        <classes>
+            <class name="com.praktikum.uas.nisa.ProductTest">
+                <methods>
+                    <include name="testViewProductList"/>
+                    <include name="testProductDetails"/>
+                    <include name="testProductNavigation"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- 🔹 CART TESTS -->
+    <test name="Cart Tests">
+        <classes>
+            <class name="com.praktikum.uas.nisa.CartTest">
+                <methods>
+                    <include name="testAddToCart"/>
+                    <include name="testRemoveFromCart"/>
+                    <include name="testEmptyCart"/>
+                    <include name="testAddMultipleProducts"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
